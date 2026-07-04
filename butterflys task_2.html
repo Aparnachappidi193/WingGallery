@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+    <style>
+        body{
+            background: linear-gradient(135deg,#f6e7ff,#eaf3ff,#ffffff);
+            text-align:center;
+            padding-top:5%;
+            font-family:Arial, sans-serif;
+        }
+        #box_container{
+            width:70vw;
+            height:70vh;
+            margin:20px auto;
+
+            background:white;
+
+            border:3px solid #cbb6ff;
+
+            border-radius:30px;
+
+            display:flex;
+            flex-wrap:wrap;
+
+            overflow:auto;
+
+            padding:20px;
+
+            gap:15px;
+
+            box-shadow:0 10px 25px rgba(0,0,0,0.15);
+        }
+        button{
+            width:120px;
+            height:45px;
+
+            cursor:pointer;
+
+            border:none;
+
+            border-radius:10px 10px 0 0;
+
+            color:white;
+
+            font-weight:bold;
+
+            transition:.3s;
+        }
+        button:hover{
+            transform:translateY(-4px);
+
+            box-shadow:0 8px 15px rgba(0,0,0,.25);
+        }
+        #Morpho{
+            background-color: green;
+            color: white;
+            font-weight: bolder;
+            border: none;
+            
+        }
+        #colias{
+            background-color: fuchsia;
+            color: white;
+            font-weight: bolder;
+            border: none;
+        }
+        #zebra{
+            background-color:blue;
+            color: white;
+            font-weight: bolder;
+            border: none;
+        }
+        #skipper{
+            background-color:orangered;
+            color: white;
+            font-weight: bolder;
+            border: none;
+        }
+        #monarch{
+            background-color:black;
+            color: white;
+            font-weight: bolder;
+            border: none;
+        }
+        #shallow{
+            background-color:aqua;
+            color: white;
+            font-weight: bolder;
+            border: none;
+        }
+        .ball{
+             width:120px;
+            height:120px;
+
+            object-fit:cover;
+
+            border-radius:25px;
+
+            border:3px solid white;
+
+            transition:.5s;
+
+            box-shadow:0 6px 15px rgba(0,0,0,.2); 
+            
+        } 
+        .ball:hover{
+             transform:scale(1.1) rotate(6deg);
+
+             box-shadow:0 12px 25px rgba(0,0,0,.35);
+        } 
+        button:focus{
+             outline:none;
+             box-shadow:0 0 15px white;
+        }
+        
+    </style>
+
+</head>
+<body>
+    <button id="Morpho" onclick="add_color_to_your_life('https://wallpaperaccess.com/full/371580.jpg')">Blue Morpho</button>
+    <button id="colias" onclick="add_color_to_your_life('https://wallpaperaccess.com/full/527442.jpg')">Colias Croceus</button>
+    <button id="zebra" onclick="add_color_to_your_life('https://wallpapercave.com/wp/wp2087059.jpg')">Zebra</button>
+    <button id="skipper" onclick="add_color_to_your_life('https://thumbs.dreamstime.com/z/blue-butterfly-white-background-31055627.jpg')">Skipper</button>
+    <button id="monarch" onclick="add_color_to_your_life('https://images5.alphacoders.com/136/1362021.jpeg')">Monarch</button>
+    <button id="shallow" onclick="add_color_to_your_life('https://png.pngtree.com/thumb_back/fw800/background/20230518/pngtree-an-orange-and-black-butterfly-sitting-on-a-white-flower-image_2538674.png')">Shallowtail</button>
+    <div id="box_container"></div>
+
+    <script>
+        let color_box=['Morpho','colias','zebra','skipper','monarch','shallow']
+
+        function add_color_to_your_life(url){
+            let a=document.getElementById('box_container')
+
+            let box=document.createElement('img')
+            box.classList.add("ball")
+            box.src=url
+            box.style.objectFit='cover'
+            // box.style.width='120px'
+            // box.style.height='120px'
+            // box.style.borderRadius='30%'
+            // box.style.margin='5px'
+            a.appendChild(box)
+        }
+    </script>
+
+</body>
+</html>
